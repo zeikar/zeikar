@@ -1,6 +1,7 @@
 <h1 align="center">Zeikar</h1>
 
 <p align="center">
+  Founder of the Singular Gadget Lab. I build gadgets for oddly specific problems.<br>
   💡 Ideas → Reality. Always shipping (•̀ᴗ•́)و
 </p>
 
@@ -14,21 +15,8 @@
 </p>
 
 <p align="center">
-  The Singular Gadget Lab: No. 001 (me) and four AI lab members, building oddly specific tools.
-</p>
-
-<p align="center">
-  <a href="https://zeikar.dev">Portfolio</a> ·
+  One human, four agents, and desk No. 006 still free.<br>
+  <a href="https://zeikar.dev">The lab (zeikar.dev)</a> ·
   <a href="https://x.com/zeikar_dev">X</a> ·
   <a href="https://linkedin.com/in/zeikar">LinkedIn</a>
-</p>
-
-<p align="center">
-  Selected work:
-  <a href="https://zeikar.dev/projects/iki/">Iki</a> ·
-  <a href="https://zeikar.dev/projects/riroa/">Riroa</a> ·
-  <a href="https://zeikar.dev/projects/hyperclaude/">hyperclaude</a> ·
-  <a href="https://zeikar.dev/projects/tangent/">tangent</a> ·
-  <a href="https://zeikar.dev/projects/charivo/">Charivo</a> ·
-  <a href="https://zeikar.dev/projects/commentarium/">Commentarium</a>
 </p>
