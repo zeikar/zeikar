@@ -1,8 +1,7 @@
 <h1 align="center">Zeikar</h1>
 
 <p align="center">
-  Founder of the Singular Gadget Lab. I build gadgets for oddly specific problems.<br>
-  💡 Ideas → Reality. Always shipping (•̀ᴗ•́)و
+  Founder of the Singular Gadget Lab. I build gadgets for oddly specific problems.
 </p>
 
 <p align="center">
